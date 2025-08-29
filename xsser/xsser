@@ -1,0 +1,43 @@
+#!/usr/bin/python3
+# -*- coding: utf-8 -*-
+# vim: set expandtab tabstop=4 shiftwidth=4:
+"""
+This file is part of the XSSer project, https://xsser.03c8.net
+
+Copyright (c) 2010/2020 | psy <epsylon@riseup.net>
+
+xsser is free software; you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free
+Software Foundation version 3 of the License.
+
+xsser is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+FOR A PARTICULAR PURPOSE. See the GNU General Public License for more
+details.
+
+You should have received a copy of the GNU General Public License along
+with xsser; if not, write to the Free Software Foundation, Inc., 51
+Franklin St, Fifth Floor, Boston, MA 02110-1301 USA
+"""
+
+# Import necessary modules
+from core.main import xsser
+
+# NullOutput class to suppress unnecessary output
+class NullOutput(object):
+    def write(self, text):
+        pass
+    
+    def flush(self):
+        pass
+
+# Main function to execute the xsser program
+if __name__ == "__main__":
+    app = xsser()  # Create an instance of the xsser application
+    options = app.create_options()  # Create options for the app
+
+    if options:
+        app.set_options(options)  # Set options for the app
+        app.run()  # Run the application
+
+    app.land(True)  # End the application flow, passing `True` as the argument

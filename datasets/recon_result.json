@@ -1,0 +1,21 @@
+{
+  "target_url": "http://150.1.7.104/dvwa/",
+  "headers": {
+    "Date": "Wed, 13 Aug 2025 01:33:31 GMT",
+    "Server": "Apache/2.2.8 (Ubuntu) DAV/2",
+    "X-Powered-By": "PHP/5.2.4-2ubuntu5.10",
+    "Pragma": "no-cache",
+    "Cache-Control": "no-cache, must-revalidate",
+    "Expires": "Tue, 23 Jun 2009 12:00:00 GMT",
+    "Content-Length": "1289",
+    "Keep-Alive": "timeout=15, max=99",
+    "Connection": "Keep-Alive",
+    "Content-Type": "text/html;charset=utf-8"
+  },
+  "technologies": [
+    "PHP/5.2.4-2ubuntu5.10",
+    "Apache/2.2.8 (Ubuntu) DAV/2"
+  ],
+  "ip": "150.1.7.104",
+  "location": "Not Implemented"
+}

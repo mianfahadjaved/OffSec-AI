@@ -1,0 +1,393 @@
+
+    <html>
+    <head>
+        <title>🛡 Basic AI-Driven Pentesting Report</title>
+        <style>
+            body {
+                background-color: white;
+                color: #1e293b;
+                font-family: Arial, sans-serif;
+                margin: 40px;
+            }
+            h1 {
+                color: #1e3a8a;
+                text-align: center;
+            }
+            h2 {
+                color: #1e40af;
+                border-bottom: 2px solid #1e3a8a;
+                padding-bottom: 4px;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 30px;
+            }
+            th, td {
+                border: 1px solid #cbd5e1;
+                padding: 10px;
+                text-align: left;
+            }
+            th {
+                background-color: #1e3a8a;
+                color: white;
+            }
+            .Critical { background-color: #dc2626; color: white; padding: 4px 8px; border-radius: 4px; }
+            .High     { background-color: #f97316; color: white; padding: 4px 8px; border-radius: 4px; }
+            .Medium   { background-color: #facc15; color: black; padding: 4px 8px; border-radius: 4px; }
+            .Low      { background-color: #10b981; color: white; padding: 4px 8px; border-radius: 4px; }
+            .export-btn {
+                display: inline-block;
+                padding: 10px 20px;
+                margin-bottom: 20px;
+                background-color: #1e3a8a;
+                color: white;
+                text-decoration: none;
+                border-radius: 5px;
+                font-weight: bold;
+            }
+        </style>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    </head>
+    <body>
+        <a class="export-btn" onclick="html2pdf().from(document.body).save('basic_scan_report_20250722_143900.pdf')">⬇ Export PDF</a>
+        <h1>🛡 Basic AI-Driven Pentesting Report</h1>
+        <p><strong>Scan Target:</strong> http://150.1.7.104/dvwa/login.php<br>
+        <strong>Scan Time:</strong> 2025-07-22T14:39:00.230303<br>
+        <strong>Total Vulnerabilities Found:</strong> 18</p>
+
+        <h2>Recon Information</h2>
+        <table>
+            <tr><th>IP Address</th><td>150.1.7.104</td></tr>
+            <tr><th>Technologies</th><td>PHP, Apache/2.2.8 (Ubuntu) DAV/2, PHP/5.2.4-2ubuntu5.10</td></tr>
+            <tr><th>Location</th><td>Not Implemented</td></tr>
+        </table>
+
+        <h3>Headers</h3>
+        <table>
+            <tr><th>Header</th><th>Value</th></tr>
+    <tr><td>Date</td><td>Tue, 22 Jul 2025 18:38:57 GMT</td></tr><tr><td>Server</td><td>Apache/2.2.8 (Ubuntu) DAV/2</td></tr><tr><td>X-Powered-By</td><td>PHP/5.2.4-2ubuntu5.10</td></tr><tr><td>Pragma</td><td>no-cache</td></tr><tr><td>Cache-Control</td><td>no-cache, must-revalidate</td></tr><tr><td>Expires</td><td>Tue, 23 Jun 2009 12:00:00 GMT</td></tr><tr><td>Set-Cookie</td><td>PHPSESSID=d07f45831be75ae433737aa8022fe8cc; path=/, security=high</td></tr><tr><td>Content-Length</td><td>1289</td></tr><tr><td>Keep-Alive</td><td>timeout=15, max=100</td></tr><tr><td>Connection</td><td>Keep-Alive</td></tr><tr><td>Content-Type</td><td>text/html;charset=utf-8</td></tr>
+        </table>
+
+        <h2>Vulnerability Severity Distribution</h2>
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAHgCAYAAAA10dzkAAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjEwLjMsIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvZiW1igAAAAlwSFlzAAAPYQAAD2EBqD+naQAATOFJREFUeJzt3Xl8VNXh/vFnZrJvJCEJAcIWSFgUUAQUtIpWpYq2VFtXrGjdqrVftdraX63WuuAurrgiqHVHqcrigoKCC7ggsiesSSAh+56Zycz8/hiMRnYykzMz9/N+vfKSzEzufUYxeXLOvefYfD6fTwAAALAMu+kAAAAA6FwUQAAAAIuhAAIAAFgMBRAAAMBiKIAAAAAWQwEEAACwGAogAACAxVAAAQAALIYCCAAAYDEUQAAAAIuhAAIAAFgMBRAAAMBiKIAAAAAWQwEEAACwGAogAACAxVAAAQAALIYCCAAAYDEUQAAAAIuhAAIAAFgMBRAAAMBiKIAAAAAWQwEEAACwGAogAACAxVAAAQAALIYCCAAAYDEUQAAAAIuhAAIAAFgMBRAAAMBiKIAAAAAWQwEEAACwGAogAACAxVAAAQAALIYCCAAAYDEUQAAAAIuhAAIAAFgMBRAAAMBiKIAAAAAWQwEEAACwGAogAACAxVAAAQAALIYCCAAAYDEUQAAAAIuhAAIAAFgMBRAAAMBiKIAAAAAWQwEEAACwGAogAACAxVAAAQAALIYCCAAAYDEUQAAAAIuhAAIAAFgMBRAAAMBiKIAAAAAWQwEEgBA2efJkTZw40XQMABGGAggAAGAxFEAACFOLFi3S6NGjFRsbq+7du+vGG29Ua2urJOndd99VamqqPB6PJGn58uWy2Wy68cYb277+kksu0aRJk4xkB2AWBRAAwlBJSYlOPfVUjRo1St99952mTZumZ599Vrfffrsk6Re/+IXq6+v17bffSvKXxYyMDC1cuLDtGIsWLdK4ceMMpAdgGgUQAMLQ448/rl69eunRRx/VoEGDNHHiRN166626//775fV61aVLFx122GFthW/hwoW69tpr9e2336qhoUElJSUqLCzUcccdZ/aNADCCAggAYWjNmjUaM2aMbDZb22NHH320GhoaVFxcLEk67rjjtHDhQvl8Pn366ac644wzNHjwYC1evFiLFi1Sjx49lJeXZ+otADAoynQAAEBwjBs3TtOnT9d3332n6OhoDRo0SOPGjdPChQtVXV3N6B9gYYwAAkAYGjx4sD7//HP5fL62x5YsWaLk5GTl5ORI+vE6wAcffLCt7P1QABcuXMj1f4CFUQCBELZw4ULZbDbV1NTs9XV9+/bV1KlTA3becePG6ZprrgnY8dAxtbW1Wr58ebuPyy67TEVFRbr66qu1du1a/e9//9Mtt9yi6667Tna7/1t7Wlqahg0bpv/+979tZe/YY4/VN998o/Xr1zMCCFgYBRDoJKWlpbr66quVm5ur2NhY9erVS6effroWLFiwx68ZO3astm/fri5dukiSZsyYodTU1F1et2zZMl122WXBig7DFi5cqMMPP7zdx2233aa5c+dq6dKlGj58uK644gr98Y9/1E033dTua4877jh5PJ62Apienq4hQ4YoOztbAwcONPBuAIQCm++n8wcAgmLz5s06+uijlZqaqv/85z8aOnSo3G633nvvPT311FNau3btLl/jdrsVHR3d7rEZM2bommuu2eeIYEeNGzdOhx12WEBHFQEAoYMRQKATXHnllbLZbFq6dKnOPPNM5efn65BDDtF1112nL774QpJks9k0bdo0/frXv1ZiYqLuuOOOdlPACxcu1EUXXaTa2lrZbDbZbDb9+9//lrTrFHBNTY0uv/xydevWTXFxcTr00EP17rvvSpIqKyt17rnnqmfPnkpISNDQoUP18ssvd/a/EgCAQdwFDARZVVWV5s+frzvuuEOJiYm7PP/TKd1///vfuuuuuzR16lRFRUVp48aNbc+NHTtWU6dO1c0336x169ZJkpKSknY5ntfr1SmnnKL6+nq9+OKL6t+/v1avXi2HwyFJamlp0RFHHKG///3vSklJ0Zw5c3TBBReof//+Gj16dIDfPQAgFFEAgSArLCyUz+fToEGD9vna8847TxdddFHb5z8tgDExMerSpYtsNpuys7P3eIwPP/xQS5cu1Zo1a5Sfny9Jys3NbXu+Z8+euv7669s+v/rqq/Xee+/ptddeowACgEVQAIEgO5DLbEeOHNnh8y1fvlw5OTlt5e/nPB6P7rzzTr322msqKSmRy+WS0+lUQkJCh88NAAgPFEAgyPLy8mSz2XZ7o8fP7W6K+EDFx8fv9fl7771XDz30kKZOnaqhQ4cqMTFR11xzjVwuV4fPDQAID9wEAgRZenq6xo8fr8ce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" alt="Vuln Chart">
+
+        <h2>Detected Vulnerabilities</h2>
+        <table>
+            <tr><th>#</th><th>Type</th><th>Severity</th><th>Details</th><th>CVEs</th></tr>
+    
+            <tr>
+                <td>1</td>
+                <td>Default Credentials</td>
+                <td><span class='Critical'>Critical</span></td>
+                <td>Default credentials found: admin:admin</td>
+                <td>CVE-2023-28633</td>
+            </tr>
+        
+            <tr>
+                <td>2</td>
+                <td>Sensitive File Exposure</td>
+                <td><span class='High'>High</span></td>
+                <td>Sensitive file found: /wp-config.php</td>
+                <td>CVE-2023-28634</td>
+            </tr>
+        
+            <tr>
+                <td>3</td>
+                <td>Sensitive File Exposure</td>
+                <td><span class='High'>High</span></td>
+                <td>Sensitive file found: /.env</td>
+                <td>CVE-2023-28634</td>
+            </tr>
+        
+            <tr>
+                <td>4</td>
+                <td>Sensitive File Exposure</td>
+                <td><span class='High'>High</span></td>
+                <td>Sensitive file found: /config.php</td>
+                <td>CVE-2023-28634</td>
+            </tr>
+        
+            <tr>
+                <td>5</td>
+                <td>Sensitive File Exposure</td>
+                <td><span class='High'>High</span></td>
+                <td>Sensitive file found: /admin/</td>
+                <td>CVE-2023-28634</td>
+            </tr>
+        
+            <tr>
+                <td>6</td>
+                <td>Sensitive File Exposure</td>
+                <td><span class='High'>High</span></td>
+                <td>Sensitive file found: /phpinfo.php</td>
+                <td>CVE-2023-28634</td>
+            </tr>
+        
+            <tr>
+                <td>7</td>
+                <td>Sensitive File Exposure</td>
+                <td><span class='High'>High</span></td>
+                <td>Sensitive file found: /.git/config</td>
+                <td>CVE-2023-28634</td>
+            </tr>
+        
+            <tr>
+                <td>8</td>
+                <td>Sensitive File Exposure</td>
+                <td><span class='High'>High</span></td>
+                <td>Sensitive file found: /backup/</td>
+                <td>CVE-2023-28634</td>
+            </tr>
+        
+            <tr>
+                <td>9</td>
+                <td>Sensitive File Exposure</td>
+                <td><span class='High'>High</span></td>
+                <td>Sensitive file found: /db/</td>
+                <td>CVE-2023-28634</td>
+            </tr>
+        
+            <tr>
+                <td>10</td>
+                <td>Missing Security Header: Strict-Transport-Security</td>
+                <td><span class='High'>High</span></td>
+                <td>The Strict-Transport-Security header is not set</td>
+                <td>CVE-2023-28625</td>
+            </tr>
+        
+            <tr>
+                <td>11</td>
+                <td>Missing Security Header: Content-Security-Policy</td>
+                <td><span class='High'>High</span></td>
+                <td>The Content-Security-Policy header is not set</td>
+                <td>CVE-2023-27535</td>
+            </tr>
+        
+            <tr>
+                <td>12</td>
+                <td>Missing Security Header: X-Frame-Options</td>
+                <td><span class='Medium'>Medium</span></td>
+                <td>The X-Frame-Options header is not set</td>
+                <td>CVE-2023-28626</td>
+            </tr>
+        
+            <tr>
+                <td>13</td>
+                <td>Missing Security Header: X-Content-Type-Options</td>
+                <td><span class='Medium'>Medium</span></td>
+                <td>The X-Content-Type-Options header is not set</td>
+                <td>CVE-2023-28627</td>
+            </tr>
+        
+            <tr>
+                <td>14</td>
+                <td>Missing Security Header: X-XSS-Protection</td>
+                <td><span class='Medium'>Medium</span></td>
+                <td>The X-XSS-Protection header is not set</td>
+                <td>CVE-2023-28628</td>
+            </tr>
+        
+            <tr>
+                <td>15</td>
+                <td>Information Disclosure</td>
+                <td><span class='Low'>Low</span></td>
+                <td>Server header reveals: Apache/2.2.8 (Ubuntu) DAV/2</td>
+                <td>CVE-2023-28629</td>
+            </tr>
+        
+            <tr>
+                <td>16</td>
+                <td>Command Injection vulnerability</td>
+                <td><span class='Critical'>Critical</span></td>
+                <td>;</td>
+                <td>CVE-2023-22374, CVE-2023-0266</td>
+            </tr>
+        
+            <tr>
+                <td>17</td>
+                <td>Server-Side Request Forgery vulnerability</td>
+                <td><span class='High'>High</span></td>
+                <td>http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"</td>
+                <td>CVE-2023-35945, CVE-2023-27997</td>
+            </tr>
+        
+            <tr>
+                <td>18</td>
+                <td>SSL/TLS Not Available</td>
+                <td><span class='High'>High</span></td>
+                <td>Server does not support HTTPS or SSL/TLS is misconfigured</td>
+                <td>CVE-2023-23458</td>
+            </tr>
+        
+        </table>
+
+        <h2>Active Exploitation Results</h2>
+        <table>
+            <tr><th>#</th><th>Type</th><th>Exploit Result</th><th>Severity</th><th>Details</th><th>CVEs</th></tr>
+    
+            <tr>
+                <td>1</td>
+                <td>Default Credentials</td>
+                <td>Exploit attempted, default credentials did not work</td>
+                <td><span class='Critical'>Critical</span></td>
+                <td>Default credentials found: admin:admin</td>
+                <td>CVE-2023-28633</td>
+            </tr>
+        
+            <tr>
+                <td>2</td>
+                <td>Sensitive File Exposure</td>
+                <td>Exploit successful: Able to access /wp-config.php, content length 1289</td>
+                <td><span class='High'>High</span></td>
+                <td>Sensitive file found: /wp-config.php</td>
+                <td>CVE-2023-28634</td>
+            </tr>
+        
+            <tr>
+                <td>3</td>
+                <td>Sensitive File Exposure</td>
+                <td>Exploit successful: Able to access /.env, content length 1289</td>
+                <td><span class='High'>High</span></td>
+                <td>Sensitive file found: /.env</td>
+                <td>CVE-2023-28634</td>
+            </tr>
+        
+            <tr>
+                <td>4</td>
+                <td>Sensitive File Exposure</td>
+                <td>Exploit successful: Able to access /config.php, content length 1289</td>
+                <td><span class='High'>High</span></td>
+                <td>Sensitive file found: /config.php</td>
+                <td>CVE-2023-28634</td>
+            </tr>
+        
+            <tr>
+                <td>5</td>
+                <td>Sensitive File Exposure</td>
+                <td>Exploit successful: Able to access /admin/, content length 1289</td>
+                <td><span class='High'>High</span></td>
+                <td>Sensitive file found: /admin/</td>
+                <td>CVE-2023-28634</td>
+            </tr>
+        
+            <tr>
+                <td>6</td>
+                <td>Sensitive File Exposure</td>
+                <td>Exploit successful: Able to access /phpinfo.php, content length 1289</td>
+                <td><span class='High'>High</span></td>
+                <td>Sensitive file found: /phpinfo.php</td>
+                <td>CVE-2023-28634</td>
+            </tr>
+        
+            <tr>
+                <td>7</td>
+                <td>Sensitive File Exposure</td>
+                <td>Exploit successful: Able to access /.git/config, content length 1289</td>
+                <td><span class='High'>High</span></td>
+                <td>Sensitive file found: /.git/config</td>
+                <td>CVE-2023-28634</td>
+            </tr>
+        
+            <tr>
+                <td>8</td>
+                <td>Sensitive File Exposure</td>
+                <td>Exploit successful: Able to access /backup/, content length 1289</td>
+                <td><span class='High'>High</span></td>
+                <td>Sensitive file found: /backup/</td>
+                <td>CVE-2023-28634</td>
+            </tr>
+        
+            <tr>
+                <td>9</td>
+                <td>Sensitive File Exposure</td>
+                <td>Exploit successful: Able to access /db/, content length 1289</td>
+                <td><span class='High'>High</span></td>
+                <td>Sensitive file found: /db/</td>
+                <td>CVE-2023-28634</td>
+            </tr>
+        
+            <tr>
+                <td>10</td>
+                <td>Missing Security Header: Strict-Transport-Security</td>
+                <td>Exploit successful: Strict-Transport-Security header is missing</td>
+                <td><span class='High'>High</span></td>
+                <td>The Strict-Transport-Security header is not set</td>
+                <td>CVE-2023-28625</td>
+            </tr>
+        
+            <tr>
+                <td>11</td>
+                <td>Missing Security Header: Content-Security-Policy</td>
+                <td>Exploit successful: Content-Security-Policy header is missing</td>
+                <td><span class='High'>High</span></td>
+                <td>The Content-Security-Policy header is not set</td>
+                <td>CVE-2023-27535</td>
+            </tr>
+        
+            <tr>
+                <td>12</td>
+                <td>Missing Security Header: X-Frame-Options</td>
+                <td>Exploit successful: X-Frame-Options header is missing</td>
+                <td><span class='Medium'>Medium</span></td>
+                <td>The X-Frame-Options header is not set</td>
+                <td>CVE-2023-28626</td>
+            </tr>
+        
+            <tr>
+                <td>13</td>
+                <td>Missing Security Header: X-Content-Type-Options</td>
+                <td>Exploit successful: X-Content-Type-Options header is missing</td>
+                <td><span class='Medium'>Medium</span></td>
+                <td>The X-Content-Type-Options header is not set</td>
+                <td>CVE-2023-28627</td>
+            </tr>
+        
+            <tr>
+                <td>14</td>
+                <td>Missing Security Header: X-XSS-Protection</td>
+                <td>Exploit successful: X-XSS-Protection header is missing</td>
+                <td><span class='Medium'>Medium</span></td>
+                <td>The X-XSS-Protection header is not set</td>
+                <td>CVE-2023-28628</td>
+            </tr>
+        
+            <tr>
+                <td>15</td>
+                <td>Information Disclosure</td>
+                <td>Exploit attempted, no sensitive info found</td>
+                <td><span class='Low'>Low</span></td>
+                <td>Server header reveals: Apache/2.2.8 (Ubuntu) DAV/2</td>
+                <td>CVE-2023-28629</td>
+            </tr>
+        
+            <tr>
+                <td>16</td>
+                <td>Command Injection vulnerability</td>
+                <td>Exploit successful: Command output detected with payload: ; ls -la</td>
+                <td><span class='Critical'>Critical</span></td>
+                <td>;</td>
+                <td>CVE-2023-22374, CVE-2023-0266</td>
+            </tr>
+        
+            <tr>
+                <td>17</td>
+                <td>Server-Side Request Forgery vulnerability</td>
+                <td>No exploit implemented for this type.</td>
+                <td><span class='High'>High</span></td>
+                <td>http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"</td>
+                <td>CVE-2023-35945, CVE-2023-27997</td>
+            </tr>
+        
+            <tr>
+                <td>18</td>
+                <td>SSL/TLS Not Available</td>
+                <td>No exploit implemented for this type.</td>
+                <td><span class='High'>High</span></td>
+                <td>Server does not support HTTPS or SSL/TLS is misconfigured</td>
+                <td>CVE-2023-23458</td>
+            </tr>
+        
+        </table>
+    </body></html>
+    

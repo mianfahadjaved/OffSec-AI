@@ -1,0 +1,13 @@
+# Virtual environments
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/

