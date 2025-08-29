@@ -7,7 +7,7 @@
 > **Advanced AI-Powered Web Application Vulnerability Scanner with Machine Learning, LLM Integration, and Reinforcement Learning**
 
 ## Introduction
-This repository is part of my MSc Cyber Security final project at University of West of England | Bristol, titled “Off-Sec AI: AI-Based Platform for Automated Penetration Testing of Web Applications.” It is designed as a proof-of-concept prototype for research and educational purposes, not a production-ready security tool.
+This repository contains the implementation of my MSc Cyber Security final project at the University of the West of England, Bristol, titled “Off-Sec AI: Exploring AI-Based Techniques for Automated Penetration Testing of Web Applications.” It is developed as a proof-of-concept academic prototype for research and learning, rather than a fully functional or commercial-grade security tool.
 
 ## 🚀 Quick Start (Kali Linux)
 
@@ -329,4 +329,5 @@ python -c "import tensorflow as tf; print('TensorFlow:', tf.__version__)"
 ## ⚠️ Disclaimer
 
 This tool is for educational and authorized security testing purposes only. Users are responsible for ensuring they have proper authorization before testing any systems. 
+
 
