@@ -6,6 +6,9 @@
 
 > **Advanced AI-Powered Web Application Vulnerability Scanner with Machine Learning, LLM Integration, and Reinforcement Learning**
 
+## Introduction
+This repository is part of my MSc Cyber Security final project at University of West of England | Bristol, titled “Off-Sec AI: AI-Based Platform for Automated Penetration Testing of Web Applications.” It is designed as a proof-of-concept prototype for research and educational purposes, not a production-ready security tool.
+
 ## 🚀 Quick Start (Kali Linux)
 
 ### Prerequisites
@@ -277,10 +280,6 @@ reports/                          # Generated reports
 - **Legal Compliance**: Ensure compliance with local laws and regulations
 - **Educational Purpose**: Designed for security research and education
 
-## 🤝 Contributing
-
-We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
-
 ### Development Setup
 ```bash
 # Fork and clone
@@ -298,13 +297,8 @@ git commit -m "Add amazing feature"
 git push origin feature/amazing-feature
 ```
 
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
 ## 🙏 Acknowledgments
 
-- **OffSec Community** for inspiration and feedback
 - **OpenAI** for LLM integration capabilities
 - **Security Researchers** worldwide for vulnerability research
 - **Open Source Community** for foundational tools and libraries
@@ -332,18 +326,7 @@ python -c "import tensorflow as tf; print('TensorFlow:', tf.__version__)"
 
 **Solution**: Use Python 3.9 or 3.10 only. The bootstrap script handles this automatically.
 
-## 📞 Support
-
-- **Issues**: [GitHub Issues](https://github.com/yourusername/offsec-ai/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/offsec-ai/discussions)
-- **Wiki**: [Project Wiki](https://github.com/yourusername/offsec-ai/wiki)
-
 ## ⚠️ Disclaimer
 
-This tool is for educational and authorized security testing purposes only. Users are responsible for ensuring they have proper authorization before testing any systems. The authors are not responsible for any misuse of this tool.
+This tool is for educational and authorized security testing purposes only. Users are responsible for ensuring they have proper authorization before testing any systems. 
 
----
-
-**Made with ❤️ by the OffSec AI Team**
-
-*Empowering security researchers with AI-powered vulnerability detection*
